@@ -3,6 +3,14 @@ function getNextTarget(now) {
     return null;
   }
 
+  const dayOfWeek = now.getDay();
+  if (dayOfWeek === 0 || dayOfWeek === 6) {
+    const monday = new Date(now);
+    monday.setDate(monday.getDate() + (dayOfWeek === 6 ? 2 : 1));
+    monday.setHours(8, 5, 0, 0);
+    return { target: monday, label: "Schulbeginn Montag" };
+  }
+
   const today = new Date(now);
   today.setHours(0, 0, 0, 0);
 

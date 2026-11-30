@@ -34,6 +34,10 @@ function updateCountdown() {
     info.textContent = t.label + " (vergangen)";
     countdown.textContent = `-${timeString}`;
   }
+
+  if (typeof updateHourglass === "function") {
+    updateHourglass(t, now, diff);
+  }
 }
 
 // Start timer after config is loaded

@@ -80,3 +80,22 @@ body.embedded-mode {
 .hide {
     display: none !important;
 }
+
+.hourglass-link {
+    position: fixed;
+    right: 1.25rem;
+    bottom: 1.25rem;
+    color: #ffffffb9;
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.hourglass-link:hover,
+.hourglass-link:focus-visible {
+    color: #fff;
+}
+
+.embedded-mode .hourglass-link {
+    display: none;
+}

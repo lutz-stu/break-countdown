@@ -9,6 +9,7 @@ A simple countdown for school start and break times.
 ## Features
 
 - Countdown to the next scheduled event
+- Animated hourglass countdown at [`sanduhr.html`](sanduhr.html)
 - Fullscreen mode
 - Embedded mode for OBS and transparent integrations
 - Responsive layout (not always working great)
@@ -68,11 +69,14 @@ The alternate configuration must include a `dates` array containing every exact 
 ├── index.html              # HTML entry point
 ├── config.json             # Schedule and label configuration
 ├── alt_config.json         # Date-specific alternate schedule
+├── sanduhr.html            # Animated hourglass countdown page
 ├── css/
-│   └── style.css           # Layout and styling
+│   ├── style.css           # Main countdown styling
+│   └── hourglass.css       # Hourglass page styling
 └── js/
     ├── config-loader.js    # Loads the configuration
     ├── schedule.js         # Finds the next target
     ├── countdown.js        # Updates the display
+    ├── hourglass.js        # Maps schedule progress to the hourglass animation
     └── fullscreen.js       # Controls fullscreen mode
 ```
